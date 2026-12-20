@@ -1,0 +1,19 @@
+{
+  "name": "perseverancia-marte-3d",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "node scripts/check.mjs"
+  },
+  "dependencies": {
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.51.1",
+    "vite": "^6.2.0"
+  }
+}
